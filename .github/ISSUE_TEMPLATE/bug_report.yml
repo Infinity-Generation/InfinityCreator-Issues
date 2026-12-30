@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Creator version
-      description: Shown in Help > About.
+      description: Shown in Help > About Infinity Creator…
     validations:
       required: true
   - type: input
