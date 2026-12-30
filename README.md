@@ -9,7 +9,7 @@ in case it's already known. If it is, add a comment or a 👍 rather than openin
 To report a bug, open a [new issue](https://github.com/Infinity-Generation/InfinityCreator-Issues/issues/new/choose)
 and include:
 
-- your Creator version (**Help > About Infinity Creator…**) and operating system
+- your Creator version (**Help > About Infinity Creator…**), operating system and graphics card (GPU)
 - what you did, what you expected, and what happened instead
 - a screenshot, a short recording or a small project that shows the problem, if you can
 

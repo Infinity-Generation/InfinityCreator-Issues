@@ -16,6 +16,14 @@ body:
       placeholder: e.g. Windows 11 24H2
     validations:
       required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card (GPU)
+      description: Especially for anything that looks wrong on screen. On Windows, Task Manager > Performance > GPU shows it.
+      placeholder: e.g. NVIDIA GeForce RTX 4070, driver 566.36
+    validations:
+      required: true
   - type: textarea
     id: what-happened
     attributes:
